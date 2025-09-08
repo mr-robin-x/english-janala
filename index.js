@@ -42,9 +42,9 @@ const word_level_display = (display) => {
   display.forEach((element) => {
     const word_level = document.createElement("div");
     word_level.innerHTML = `
-     <div class="flex flex-wrap justify-center items-center btn btn-outline btn-primary  ">
+     <div onclick=get_word(${element.level_no}) class="flex flex-wrap justify-center items-center btn btn-outline btn-primary  ">
             <img class="block"  src="./assets/fa-book-open.png" alt="" />
-            <button onclick=get_word(${element.level_no})>lesson - ${element.level_no}</button>
+            <button>lesson - ${element.level_no}</button>
           </div>
     `;
     word_level_container.appendChild(word_level);
